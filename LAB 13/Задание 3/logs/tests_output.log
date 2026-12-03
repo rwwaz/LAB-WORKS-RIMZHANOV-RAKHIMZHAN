@@ -1,0 +1,13 @@
+test_duplicate_tasks_kept (test_lab13.TaskSchedulerTests.test_duplicate_tasks_kept) ... ok
+test_empty_scheduler (test_lab13.TaskSchedulerTests.test_empty_scheduler) ... ok
+test_empty_task_rejected (test_lab13.TaskSchedulerTests.test_empty_task_rejected) ... ok
+test_fifo_in_normal_queue (test_lab13.TaskSchedulerTests.test_fifo_in_normal_queue) ... ok
+test_fifo_in_urgent_queue (test_lab13.TaskSchedulerTests.test_fifo_in_urgent_queue) ... ok
+test_log (test_lab13.TaskSchedulerTests.test_log) ... ok
+test_normal_served_after_urgent_empty (test_lab13.TaskSchedulerTests.test_normal_served_after_urgent_empty) ... ok
+test_urgent_first (test_lab13.TaskSchedulerTests.test_urgent_first) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK

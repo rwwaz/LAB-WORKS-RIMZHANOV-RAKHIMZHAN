@@ -1,0 +1,13 @@
+test_closing_on_empty_stack (test_lab13.BracketsTests.test_closing_on_empty_stack) ... ok
+test_correct_mixed (test_lab13.BracketsTests.test_correct_mixed) ... ok
+test_duplicate_pairs (test_lab13.BracketsTests.test_duplicate_pairs) ... ok
+test_empty_string (test_lab13.BracketsTests.test_empty_string) ... ok
+test_error_position (test_lab13.BracketsTests.test_error_position) ... ok
+test_other_symbols_ignored (test_lab13.BracketsTests.test_other_symbols_ignored) ... ok
+test_unclosed_opening (test_lab13.BracketsTests.test_unclosed_opening) ... ok
+test_wrong_order (test_lab13.BracketsTests.test_wrong_order) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK

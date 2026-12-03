@@ -1,0 +1,12 @@
+test_add_and_show (test_lab13.ShoppingListTests.test_add_and_show) ... ok
+test_duplicate_ignored (test_lab13.ShoppingListTests.test_duplicate_ignored) ... ok
+test_empty_list (test_lab13.ShoppingListTests.test_empty_list) ... ok
+test_empty_name_rejected (test_lab13.ShoppingListTests.test_empty_name_rejected) ... ok
+test_json_roundtrip (test_lab13.ShoppingListTests.test_json_roundtrip) ... ok
+test_remove_last_item_gives_empty_list (test_lab13.ShoppingListTests.test_remove_last_item_gives_empty_list) ... ok
+test_remove_missing (test_lab13.ShoppingListTests.test_remove_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
