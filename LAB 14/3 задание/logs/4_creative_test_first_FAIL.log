@@ -1,0 +1,22 @@
+E..E.....
+======================================================================
+ERROR: test_discount (test_solution.CartTotalTests.test_discount)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/work/v17/lab14/test_solution.py", line 31, in test_discount
+    self.assertAlmostEqual(cart_total([(1000, 1), (500, 2)], 10), 1800)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: cart_total() takes 1 positional argument but 2 were given
+
+======================================================================
+ERROR: test_invalid_discount (test_solution.CartTotalTests.test_invalid_discount)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/work/v17/lab14/test_solution.py", line 35, in test_invalid_discount
+    cart_total([(100, 1)], 101)
+TypeError: cart_total() takes 1 positional argument but 2 were given
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+FAILED (errors=2)

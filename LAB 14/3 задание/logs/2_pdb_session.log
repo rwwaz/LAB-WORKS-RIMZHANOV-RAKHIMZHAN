@@ -1,0 +1,31 @@
+> /home/claude/work/v17/lab14/solution.py(7)cart_total()
+-> total = price * qty  # дефект: присваивание вместо накопления (+=)
+(Pdb) 0
+(Pdb) 100
+(Pdb) 2
+(Pdb) > /home/claude/work/v17/lab14/solution.py(3)cart_total()
+-> for price, qty in items:
+(Pdb) 200
+(Pdb) > /home/claude/work/v17/lab14/solution.py(7)cart_total()
+-> total = price * qty  # дефект: присваивание вместо накопления (+=)
+(Pdb) 200
+(Pdb) 50
+(Pdb) 1
+(Pdb) > /home/claude/work/v17/lab14/solution.py(3)cart_total()
+-> for price, qty in items:
+(Pdb) 50
+(Pdb) > /home/claude/work/v17/lab14/solution.py(7)cart_total()
+-> total = price * qty  # дефект: присваивание вместо накопления (+=)
+(Pdb) F
+======================================================================
+FAIL: test_several_items (test_solution.CartTotalTests.test_several_items)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/work/v17/lab14/test_solution.py", line 10, in test_several_items
+    self.assertEqual(cart_total([(100, 2), (50, 1), (10, 5)]), 300)
+AssertionError: 50 != 300
+
+----------------------------------------------------------------------
+Ran 1 test in 0.012s
+
+FAILED (failures=1)

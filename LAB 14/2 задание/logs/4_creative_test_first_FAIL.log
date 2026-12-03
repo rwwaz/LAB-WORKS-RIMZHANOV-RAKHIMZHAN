@@ -1,0 +1,13 @@
+F.....
+======================================================================
+FAIL: test_code_case_and_spaces_ignored (test_solution.FindPriceTests.test_code_case_and_spaces_ignored)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/work/v11/lab14/test_solution.py", line 27, in test_code_case_and_spaces_ignored
+    self.assertEqual(find_price(self.catalog, " b2 "), 1200)
+AssertionError: None != 1200
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+FAILED (failures=1)

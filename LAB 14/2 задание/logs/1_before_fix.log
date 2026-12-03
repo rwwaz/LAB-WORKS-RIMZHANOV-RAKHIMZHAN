@@ -1,0 +1,26 @@
+test_empty_catalog (test_solution.FindPriceTests.test_empty_catalog) ... FAIL
+test_existing_code (test_solution.FindPriceTests.test_existing_code) ... ok
+test_first_and_last_items (test_solution.FindPriceTests.test_first_and_last_items) ... ok
+test_missing_code (test_solution.FindPriceTests.test_missing_code) ... FAIL
+test_zero_price_is_not_missing (test_solution.FindPriceTests.test_zero_price_is_not_missing) ... ok
+
+======================================================================
+FAIL: test_empty_catalog (test_solution.FindPriceTests.test_empty_catalog)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/work/v11/lab14/test_solution.py", line 16, in test_empty_catalog
+    self.assertIsNone(find_price({}, "A1"))
+AssertionError: 0 is not None
+
+======================================================================
+FAIL: test_missing_code (test_solution.FindPriceTests.test_missing_code)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/work/v11/lab14/test_solution.py", line 13, in test_missing_code
+    self.assertIsNone(find_price(self.catalog, "ZZ"))
+AssertionError: 0 is not None
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+FAILED (failures=2)

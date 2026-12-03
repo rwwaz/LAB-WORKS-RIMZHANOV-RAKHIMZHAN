@@ -1,0 +1,11 @@
+test_code_case_and_spaces_ignored (test_solution.FindPriceTests.test_code_case_and_spaces_ignored) ... ok
+test_empty_catalog (test_solution.FindPriceTests.test_empty_catalog) ... ok
+test_existing_code (test_solution.FindPriceTests.test_existing_code) ... ok
+test_first_and_last_items (test_solution.FindPriceTests.test_first_and_last_items) ... ok
+test_missing_code (test_solution.FindPriceTests.test_missing_code) ... ok
+test_zero_price_is_not_missing (test_solution.FindPriceTests.test_zero_price_is_not_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

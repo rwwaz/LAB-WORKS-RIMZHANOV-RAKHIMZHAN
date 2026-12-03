@@ -1,0 +1,43 @@
+test_fractional (test_solution.RectangleAreaTests.test_fractional) ... FAIL
+test_negative_side (test_solution.RectangleAreaTests.test_negative_side) ... ok
+test_normal (test_solution.RectangleAreaTests.test_normal) ... FAIL
+test_small_side (test_solution.RectangleAreaTests.test_small_side) ... FAIL
+test_square (test_solution.RectangleAreaTests.test_square) ... FAIL
+test_zero_side (test_solution.RectangleAreaTests.test_zero_side) ... ok
+
+======================================================================
+FAIL: test_fractional (test_solution.RectangleAreaTests.test_fractional)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/work/v1/lab14/test_solution.py", line 24, in test_fractional
+    self.assertAlmostEqual(rectangle_area(2.5, 4), 10)
+AssertionError: 6.5 != 10 within 7 places (3.5 difference)
+
+======================================================================
+FAIL: test_normal (test_solution.RectangleAreaTests.test_normal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/work/v1/lab14/test_solution.py", line 7, in test_normal
+    self.assertEqual(rectangle_area(3, 4), 12)
+AssertionError: 7 != 12
+
+======================================================================
+FAIL: test_small_side (test_solution.RectangleAreaTests.test_small_side)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/work/v1/lab14/test_solution.py", line 13, in test_small_side
+    self.assertAlmostEqual(rectangle_area(0.001, 1000), 1)
+AssertionError: 1000.001 != 1 within 7 places (999.001 difference)
+
+======================================================================
+FAIL: test_square (test_solution.RectangleAreaTests.test_square)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/work/v1/lab14/test_solution.py", line 10, in test_square
+    self.assertEqual(rectangle_area(5, 5), 25)
+AssertionError: 10 != 25
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+FAILED (failures=4)

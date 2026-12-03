@@ -1,0 +1,12 @@
+test_fractional (test_solution.RectangleAreaTests.test_fractional) ... ok
+test_negative_side (test_solution.RectangleAreaTests.test_negative_side) ... ok
+test_non_numeric_side (test_solution.RectangleAreaTests.test_non_numeric_side) ... ok
+test_normal (test_solution.RectangleAreaTests.test_normal) ... ok
+test_small_side (test_solution.RectangleAreaTests.test_small_side) ... ok
+test_square (test_solution.RectangleAreaTests.test_square) ... ok
+test_zero_side (test_solution.RectangleAreaTests.test_zero_side) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK

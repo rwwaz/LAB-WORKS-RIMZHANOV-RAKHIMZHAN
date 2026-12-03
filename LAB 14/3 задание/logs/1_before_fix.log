@@ -1,0 +1,28 @@
+test_empty_cart (test_solution.CartTotalTests.test_empty_cart) ... ok
+test_fractional_prices (test_solution.CartTotalTests.test_fractional_prices) ... FAIL
+test_negative_price (test_solution.CartTotalTests.test_negative_price) ... ok
+test_several_items (test_solution.CartTotalTests.test_several_items) ... FAIL
+test_single_item (test_solution.CartTotalTests.test_single_item) ... ok
+test_zero_price (test_solution.CartTotalTests.test_zero_price) ... ok
+test_zero_quantity (test_solution.CartTotalTests.test_zero_quantity) ... ok
+
+======================================================================
+FAIL: test_fractional_prices (test_solution.CartTotalTests.test_fractional_prices)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/work/v17/lab14/test_solution.py", line 27, in test_fractional_prices
+    self.assertAlmostEqual(cart_total([(9.99, 3), (0.5, 2)]), 30.97)
+AssertionError: 1.0 != 30.97 within 7 places (29.97 difference)
+
+======================================================================
+FAIL: test_several_items (test_solution.CartTotalTests.test_several_items)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/work/v17/lab14/test_solution.py", line 10, in test_several_items
+    self.assertEqual(cart_total([(100, 2), (50, 1), (10, 5)]), 300)
+AssertionError: 50 != 300
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+FAILED (failures=2)

@@ -1,0 +1,16 @@
+..E....
+======================================================================
+ERROR: test_non_numeric_side (test_solution.RectangleAreaTests.test_non_numeric_side)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/claude/work/v1/lab14/test_solution.py", line 29, in test_non_numeric_side
+    rectangle_area("3", 4)
+  File "/home/claude/work/v1/lab14/solution.py", line 2, in rectangle_area
+    if a <= 0 or b <= 0:
+       ^^^^^^
+TypeError: '<=' not supported between instances of 'str' and 'int'
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+FAILED (errors=1)
